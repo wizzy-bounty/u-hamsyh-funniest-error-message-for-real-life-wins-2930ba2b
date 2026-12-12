@@ -4,6 +4,7 @@ ENTRY_TEXT = (
     "ERR_TUPPERWARE_LID: Container found, matching lid missing; "
     "all 14 spare lids belong to boxes you threw away in 2021."
 )
+OUTPUT_FILENAME = "entry.txt"
 
 
 def main():
